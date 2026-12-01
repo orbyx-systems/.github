@@ -1,5 +1,7 @@
 <div align="center">
 
+<p align="right"><strong>English</strong> · <a href="./README.es.md">Español</a></p>
+
 <a href="https://github.com/orbyx-systems">
   <img src="https://raw.githubusercontent.com/orbyx-systems/.github/main/assets/orbyx-hero.png" width="100%" alt="Orbyx — Think in systems. Ship with agents." />
 </a>
